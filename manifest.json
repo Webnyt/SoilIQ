@@ -1,0 +1,58 @@
+{
+  "name": "SOILIQ — Your AI Farming Companion",
+  "short_name": "SOILIQ",
+  "description": "AI-powered farming companion for smallholder farmers in Ghana. Analyze soil, diagnose crops, get weather advice, and chat with an AI agronomist.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FEFCF6",
+  "theme_color": "#1B4332",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["agriculture", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Analyze Soil",
+      "url": "index.html#/soil",
+      "description": "Take a photo of your soil for AI analysis"
+    },
+    {
+      "name": "Plant Doctor",
+      "url": "index.html#/doctor",
+      "description": "Diagnose crop diseases from a photo"
+    },
+    {
+      "name": "AI Agronomist",
+      "url": "index.html#/chat",
+      "description": "Chat with your AI farming expert"
+    }
+  ]
+}

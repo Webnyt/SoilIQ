@@ -1,0 +1,95 @@
+[
+  {
+    "id": "fall_armyworm",
+    "name": "Fall Armyworm",
+    "name_twi": "Armyworm",
+    "crops": ["maize", "rice", "sorghum"],
+    "regions": ["Ashanti", "Northern", "Brong-Ahafo", "Eastern"],
+    "seasons": ["major_rainy", "minor_rainy"],
+    "risk_factors": {
+      "humidity_min": 60,
+      "temperature_min": 20,
+      "temperature_max": 35,
+      "rainfall": "moderate"
+    },
+    "risk_level": "high",
+    "symptoms": "Irregular holes in leaves, frass in leaf whorls",
+    "prevention": [
+      "Plant early maturing varieties",
+      "Use pheromone traps",
+      "Scout fields twice weekly",
+      "Apply neem oil at first sign"
+    ],
+    "organic_treatment": "Neem oil spray, Bacillus thuringiensis (Bt)",
+    "chemical_treatment": "Emamectin benzoate, Lambda-cyhalothrin"
+  },
+  {
+    "id": "tomato_leaf_miner",
+    "name": "Tomato Leaf Miner (Tuta absoluta)",
+    "crops": ["tomato", "potato", "pepper"],
+    "regions": ["Ashanti", "Eastern", "Volta", "Greater Accra"],
+    "seasons": ["dry", "minor_rainy"],
+    "risk_factors": {
+      "humidity_min": 40,
+      "temperature_min": 15,
+      "temperature_max": 35,
+      "rainfall": "low"
+    },
+    "risk_level": "high",
+    "symptoms": "Mines in leaves, fruit damage, wilting",
+    "prevention": [
+      "Use insect-proof nets in nurseries",
+      "Remove and destroy infested plants",
+      "Rotate crops",
+      "Install yellow sticky traps"
+    ],
+    "organic_treatment": "Neem extract, Bacillus thuringiensis",
+    "chemical_treatment": "Spinosad, Abamectin"
+  },
+  {
+    "id": "cassava_mosaic",
+    "name": "Cassava Mosaic Disease",
+    "crops": ["cassava"],
+    "regions": ["Ashanti", "Eastern", "Central", "Volta"],
+    "seasons": ["major_rainy", "dry"],
+    "risk_factors": {
+      "humidity_min": 50,
+      "temperature_min": 20,
+      "temperature_max": 32,
+      "rainfall": "any"
+    },
+    "risk_level": "medium",
+    "symptoms": "Yellow mosaic patterns on leaves, stunted growth",
+    "prevention": [
+      "Use certified disease-free cuttings",
+      "Remove infected plants immediately",
+      "Control whitefly vectors",
+      "Plant resistant varieties (Afisiafi, Bankyehemaa)"
+    ],
+    "organic_treatment": "Remove infected plants, control whiteflies with neem",
+    "chemical_treatment": "Imidacloprid for whitefly control"
+  },
+  {
+    "id": "stem_borer",
+    "name": "Maize Stem Borer",
+    "crops": ["maize", "sorghum"],
+    "regions": ["Northern", "Upper East", "Upper West", "Brong-Ahafo"],
+    "seasons": ["major_rainy"],
+    "risk_factors": {
+      "humidity_min": 55,
+      "temperature_min": 22,
+      "temperature_max": 33,
+      "rainfall": "high"
+    },
+    "risk_level": "medium",
+    "symptoms": "Dead hearts in young plants, bore holes in stems",
+    "prevention": [
+      "Intercrop with cowpea or soybean",
+      "Apply ash to leaf whorls",
+      "Early planting",
+      "Destroy crop residues after harvest"
+    ],
+    "organic_treatment": "Botanical extracts, Trichogramma wasps",
+    "chemical_treatment": "Carbofuran granules at planting"
+  }
+]

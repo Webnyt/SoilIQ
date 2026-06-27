@@ -1,0 +1,45 @@
+/**
+ * SOILIQ Dark Mode
+ * Applied via [data-theme="dark"] on <html>.
+ */
+
+[data-theme="dark"] {
+  --color-bg: #0F1A14;
+  --color-bg-secondary: #152019;
+  --color-surface: #1A2E23;
+  --color-surface-elevated: #213528;
+  --color-text: #F0F4F1;
+  --color-text-secondary: #A8B8AD;
+  --color-text-muted: #6B7F72;
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-strong: rgba(255, 255, 255, 0.12);
+
+  --glass-bg: rgba(26, 46, 35, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  --gradient-hero: linear-gradient(135deg, #0F1A14 0%, #1B4332 50%, #2D6A4F 100%);
+  --gradient-card: linear-gradient(145deg, rgba(64, 145, 108, 0.12) 0%, rgba(72, 202, 228, 0.08) 100%);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 0 1px var(--color-border);
+}
+
+[data-theme="dark"] .hero-section {
+  background: var(--gradient-hero);
+}
+
+[data-theme="dark"] .card-glass {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+}
+
+[data-theme="dark"] .bottom-nav {
+  background: rgba(15, 26, 20, 0.92);
+  border-top-color: var(--color-border);
+}
+
+[data-theme="dark"] .skeleton {
+  background: linear-gradient(90deg, #1A2E23 25%, #213528 50%, #1A2E23 75%);
+}

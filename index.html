@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="SOILIQ — Your AI Farming Companion. Analyze soil, diagnose crops, get weather advice, and chat with an AI agronomist.">
+  <meta name="theme-color" content="#1B4332">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SOILIQ">
+
+  <title>SOILIQ — Your AI Farming Companion</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/analysis.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/chat.css">
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <!-- Offline Banner -->
+  <div id="offline-banner" class="offline-banner" role="status" aria-live="polite"></div>
+
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="loading-overlay" aria-hidden="true">
+    <div class="spinner spinner-lg" role="status">
+      <span class="sr-only" data-i18n="common.loading">Loading...</span>
+    </div>
+  </div>
+
+  <div id="app">
+    <!-- App Header -->
+    <header class="app-header" role="banner">
+      <a href="#/" class="app-header__logo" aria-label="SOILIQ Home">
+        <svg class="app-header__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#1B4332"/>
+          <path d="M16 6C16 6 10 12 10 18C10 21.3 12.7 24 16 24C19.3 24 22 21.3 22 18C22 12 16 6 16 6Z" fill="#52B788"/>
+          <path d="M16 24V28" stroke="#FFD166" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>SOILIQ</span>
+      </a>
+
+      <div class="app-header__actions">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-switcher__btn lang-switcher__btn--active" data-lang="en" aria-label="English">EN</button>
+          <button class="lang-switcher__btn" data-lang="twi" aria-label="Twi">TW</button>
+          <button class="lang-switcher__btn" data-lang="dagbani" aria-label="Dagbani">DA</button>
+        </div>
+        <button id="sync-status-btn" class="theme-toggle sync-status-btn" aria-label="Sync status" title="Sync">
+          🔄
+          <span id="sync-badge" class="sync-badge" style="display:none"></span>
+        </button>
+        <button id="profile-btn" class="theme-toggle" aria-label="Profile" title="Profile">👤</button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </header>
+
+    <!-- Main Content (Router outlet) -->
+    <main id="main-content" class="main-content" role="main" aria-live="polite">
+      <!-- Home page rendered by JS -->
+    </main>
+
+    <!-- Floating Action Button -->
+    <button id="fab" class="fab ripple-container" aria-label="Chat with AI Agronomist" title="AI Agronomist">
+      💬
+    </button>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" role="navigation" aria-label="Main navigation">
+      <button class="nav-item nav-item--active" data-route="/" aria-label="Home">
+        <span class="nav-item__icon" aria-hidden="true">🏠</span>
+        <span data-i18n="nav.home">Home</span>
+      </button>
+      <button class="nav-item" data-route="/soil" aria-label="Soil Analysis">
+        <span class="nav-item__icon" aria-hidden="true">🌍</span>
+        <span data-i18n="nav.soil">Soil</span>
+      </button>
+      <button class="nav-item" data-route="/doctor" aria-label="Plant Doctor">
+        <span class="nav-item__icon" aria-hidden="true">🌿</span>
+        <span data-i18n="nav.doctor">Doctor</span>
+      </button>
+      <button class="nav-item" data-route="/weather" aria-label="Weather">
+        <span class="nav-item__icon" aria-hidden="true">⛅</span>
+        <span data-i18n="nav.weather">Weather</span>
+      </button>
+      <button class="nav-item" data-route="/chat" aria-label="AI Chat">
+        <span class="nav-item__icon" aria-hidden="true">💬</span>
+        <span data-i18n="nav.chat">Chat</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- App Scripts (ES6 Modules) -->
+  <script type="module" src="js/app.js?v=10"></script>
+</body>
+</html>

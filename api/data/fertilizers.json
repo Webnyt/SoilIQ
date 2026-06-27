@@ -1,0 +1,42 @@
+{
+  "npk_15_15_15": {
+    "name": "NPK 15-15-15",
+    "type": "compound",
+    "crops": ["maize", "rice", "vegetables"],
+    "application_rate": "2 bags per acre at planting",
+    "cost_ghs": 180,
+    "notes": "General purpose fertilizer for most field crops"
+  },
+  "urea": {
+    "name": "Urea (46% N)",
+    "type": "nitrogen",
+    "crops": ["maize", "rice", "vegetables"],
+    "application_rate": "1 bag per acre at 4 weeks",
+    "cost_ghs": 120,
+    "notes": "Top dressing for vegetative growth"
+  },
+  "sulphate_of_ammonia": {
+    "name": "Sulphate of Ammonia",
+    "type": "nitrogen",
+    "crops": ["vegetables", "rice"],
+    "application_rate": "25kg per acre",
+    "cost_ghs": 100,
+    "notes": "Good for leafy vegetables"
+  },
+  "organic_compost": {
+    "name": "Compost / Manure",
+    "type": "organic",
+    "crops": ["all"],
+    "application_rate": "5-10 tons per acre before planting",
+    "cost_ghs": 0,
+    "notes": "Improves soil structure and water retention. Free if made on farm."
+  },
+  "npk_0_20_20": {
+    "name": "NPK 0-20-20",
+    "type": "phosphorus_potassium",
+    "crops": ["root_crops", "yam", "cassava"],
+    "application_rate": "1-2 bags per acre",
+    "cost_ghs": 160,
+    "notes": "Good for root development"
+  }
+}
